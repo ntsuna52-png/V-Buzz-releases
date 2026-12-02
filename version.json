@@ -1,8 +1,8 @@
 {
-  "version": "1.3.5",
+  "version": "1.3.6",
   "notes": "アップデート",
-  "download_url": "https://github.com/ntsuna52-png/V-Buzz-releases/releases/download/v1.3.5/update.zip",
-  "size": 23237376,
-  "sha256": "caa5e2508e814d66fa4ef1dfd08862cfc797bd9cb869b7f23f51bd89bbca08cc",
-  "signature": "5b18c0dfef3c91b4e270a48000e60d6fcfef6a874ea67510e0217055c2397384ceeeb7152de62b811f2241ed98d509eccc0e0b88e2d284bf8455ddb9ed3ff70d"
+  "download_url": "https://github.com/ntsuna52-png/V-Buzz-releases/releases/download/v1.3.6/update.zip",
+  "size": 23239216,
+  "sha256": "e8e2adfbf69fdebf0ac31d1437cc7a564f5448275387bea47e102580bbd05b26",
+  "signature": "49d21b19bed293d233ee4266c398fcdda7ee98302f5b3bff1abfdd15b894764a49378e8992990a920c57c3de9d58e91b782ea22b49349004aba0af784ee5460c"
 }
